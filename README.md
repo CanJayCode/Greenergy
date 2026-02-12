@@ -1,4 +1,4 @@
-# Welcome to your Greenergy project
+# Greenergy
 
 ## Project info
 
