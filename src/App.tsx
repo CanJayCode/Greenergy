@@ -9,6 +9,7 @@ import Index from "./pages/Index";
 import Districts from "./pages/Districts";
 import CalculatorPage from "./pages/Calculator";
 import Analytics from "./pages/Analytics";
+import Insights from "./pages/Insights";
 import About from "./pages/About";
 import NotFound from "./pages/NotFound";
 
@@ -26,6 +27,7 @@ const App = () => (
           <Route path="/districts" element={<Districts />} />
           <Route path="/calculator" element={<CalculatorPage />} />
           <Route path="/analytics" element={<Analytics />} />
+          <Route path="/insights" element={<Insights />} />
           <Route path="/about" element={<About />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

@@ -8,6 +8,7 @@ const navItems = [
   { label: "Districts", path: "/districts" },
   { label: "Calculator", path: "/calculator" },
   { label: "Analytics", path: "/analytics" },
+  { label: "Insights", path: "/insights" },
   { label: "About", path: "/about" },
 ];
 
